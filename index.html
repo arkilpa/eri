@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172c25">
-  <title>Un desembre amb tu</title>
+  <meta name="theme-color" content="#101b20">
+  <title>Un desembre amb tu · Per a l’Erika</title>
   <link rel="stylesheet" href="./style.css">
   <script src="./script.js" defer></script>
 </head>
@@ -12,7 +12,7 @@
   <main id="access" class="access">
     <section class="envelope" aria-labelledby="access-title">
       <span class="seal" aria-hidden="true">❦</span>
-      <p class="eyebrow">Per a tu, amor</p>
+      <p class="eyebrow">Per a tu, Erika</p>
       <h1 id="access-title">Un desembre<br><em>amb tu</em></h1>
       <p class="intro">Darrere d’esta porta hi ha 31 sorpreses que t’he preparat. Només cal que te’n recordes d’un dia molt nostre.</p>
       <form id="access-form">
@@ -29,7 +29,7 @@
     <header class="masthead">
       <p class="eyebrow"><span aria-hidden="true">✦</span> Nadal 2026 <span aria-hidden="true">✦</span></p>
       <h1 id="calendar-title" tabindex="-1">Un desembre <em>amb tu</em></h1>
-      <p>Un trosset de natros per a cada dia de desembre.</p>
+      <p>Una part de nosaltres cada dia de desembre.</p>
     </header>
     <section class="calendar-body" aria-labelledby="month-title">
       <div class="calendar-heading">
@@ -37,15 +37,21 @@
         <p id="calendar-status" aria-live="polite"></p>
       </div>
       <div id="days" class="days"></div>
-      <p class="sign-off">T’estimo, <em>Aarón</em> <span aria-hidden="true">♥</span></p>
+      <p class="sign-off">T’estimo, Erika. <span aria-hidden="true">♥</span><br><em>Aarón</em></p>
     </section>
   </main>
 
   <section id="player" class="player" aria-label="Reproductor de música" hidden>
     <div class="player-inner">
       <div class="now-playing">
-        <span class="note-icon" aria-hidden="true">♫</span>
-        <p id="track-title" aria-live="polite"></p>
+        <div class="track-art" aria-hidden="true">
+          <span class="vinyl"></span>
+          <span class="equalizer"><i></i><i></i><i></i></span>
+        </div>
+        <div class="track-meta">
+          <p id="track-title" aria-live="polite"></p>
+          <p id="track-artist"></p>
+        </div>
       </div>
       <div class="transport">
         <button type="button" id="previous" class="icon-button" aria-label="Cançó anterior" title="Cançó anterior" data-icon="previous"></button>
@@ -59,14 +65,14 @@
       </div>
       <div class="player-tools">
         <div class="volume">
-          <span id="volume-icon" aria-hidden="true"></span>
+          <button id="volume-icon" type="button" class="icon-button" aria-label="Silenciar" title="Silenciar"></button>
           <input id="volume" type="range" min="0" max="1" value="0.28" step="0.01" aria-label="Volum">
         </div>
         <button type="button" id="playlist-toggle" class="icon-button" aria-label="Llista de cançons" title="Llista de cançons" aria-expanded="false" aria-controls="playlist" data-icon="list"></button>
       </div>
       <p id="player-message" class="player-message" role="status" hidden></p>
       <section id="playlist" class="playlist" aria-labelledby="playlist-title" hidden>
-        <h2 id="playlist-title">Les nostres cançons</h2>
+        <div class="playlist-heading"><h2 id="playlist-title">Les nostres cançons</h2><span id="track-count"></span></div>
         <ol id="track-list"></ol>
       </section>
     </div>
@@ -78,14 +84,23 @@
       <form method="dialog" class="close-form">
         <button class="icon-button" aria-label="Tancar la sorpresa" title="Tancar la sorpresa" data-icon="close" autofocus></button>
       </form>
-      <span id="surprise-icon" class="seal small" aria-hidden="true"></span>
-      <p id="surprise-date" class="eyebrow"></p>
-      <h2 id="surprise-title"></h2>
-      <figure id="surprise-photo" hidden><img id="photo" alt=""></figure>
-      <p id="photo-error" class="error" hidden>La foto no s’ha pogut carregar.</p>
-      <div id="surprise-text" class="surprise-text"></div>
-      <canvas id="effects" aria-hidden="true"></canvas>
+      <figure id="surprise-photo" class="memory-photo" hidden><img id="photo" alt=""></figure>
+      <article class="memory-letter">
+        <header class="memory-heading">
+          <p id="surprise-date" class="eyebrow"></p>
+          <span id="surprise-icon" class="memory-icon" aria-hidden="true"></span>
+          <h2 id="surprise-title" tabindex="-1"></h2>
+        </header>
+        <p id="photo-error" class="error" hidden>La foto no s’ha pogut carregar.</p>
+        <div id="surprise-text" class="surprise-text"></div>
+        <p id="surprise-signature" class="memory-signature">Aarón <span aria-hidden="true">♥</span></p>
+        <nav class="memory-nav" aria-label="Dies oberts">
+          <button type="button" id="day-previous"><span aria-hidden="true">←</span> Anterior</button>
+          <button type="button" id="day-next">Següent <span aria-hidden="true">→</span></button>
+        </nav>
+      </article>
     </div>
+    <canvas id="effects" aria-hidden="true"></canvas>
   </dialog>
   <noscript><p class="noscript">Activa lo JavaScript per poder obrir lo calendari.</p></noscript>
 </body>
