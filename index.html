@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b20">
+  <title>Un desembre amb tu · Per a l’Erika</title>
+  <link rel="stylesheet" href="./style.css?v=desembre-3">
+  <script src="./script.js?v=desembre-3" defer></script>
+</head>
+<body>
+  <main id="access" class="access">
+    <section class="envelope" aria-labelledby="access-title">
+      <span class="seal" aria-hidden="true">❦</span>
+      <p class="eyebrow">Per a tu, Erika</p>
+      <h1 id="access-title">Un desembre<br><em>amb tu</em></h1>
+      <p class="intro">Darrere d’esta porta hi ha 31 sorpreses que t’he preparat. Només cal que te’n recordes d’un dia molt nostre.</p>
+      <form id="access-form">
+        <label for="secret-date">Quina és la nostra data?</label>
+        <input id="secret-date" name="date" type="text" inputmode="numeric" placeholder="DD/MM/AAAA" maxlength="10" aria-describedby="date-help access-error" required>
+        <p id="date-help" class="hint">La pots escriure tota seguida, amb barres o amb guions.</p>
+        <p id="access-error" class="error" role="alert"></p>
+        <button class="primary" type="submit">Obrir lo calendari <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+  </main>
+
+  <main id="calendar" class="calendar" hidden>
+    <header class="masthead">
+      <p class="eyebrow"><span aria-hidden="true">✦</span> Nadal 2026 <span aria-hidden="true">✦</span></p>
+      <h1 id="calendar-title" tabindex="-1">Un desembre <em>amb tu</em></h1>
+      <p>Una part de nosaltres cada dia de desembre.</p>
+    </header>
+    <section class="calendar-body" aria-labelledby="month-title">
+      <div class="calendar-heading">
+        <h2 id="month-title">Les nostres sorpreses</h2>
+        <p id="calendar-status" aria-live="polite"></p>
+      </div>
+      <div id="early-invite" class="early-invite" hidden>
+        <p id="early-message">Com que sé que demà matines, et deixo obrir el dia abans amb una condició: que endevines quina és la raça de gosset que més m’agrada, jeje.</p>
+        <button id="early-open" type="button">Endevinar-ho <span aria-hidden="true">→</span></button>
+      </div>
+      <div id="days" class="days"></div>
+      <p class="sign-off">T’estimo, Erika. <span aria-hidden="true">♥</span><br><em>Aarón</em></p>
+    </section>
+  </main>
+
+  <section id="player" class="player" aria-label="Reproductor de música" hidden>
+    <div class="player-inner">
+      <div class="now-playing">
+        <div class="track-art" aria-hidden="true">
+          <span class="vinyl"></span>
+          <span class="equalizer"><i></i><i></i><i></i></span>
+        </div>
+        <div class="track-meta">
+          <p id="track-title" aria-live="polite"></p>
+          <p id="track-artist"></p>
+        </div>
+      </div>
+      <div class="transport">
+        <button type="button" id="previous" class="icon-button" aria-label="Cançó anterior" title="Cançó anterior" data-icon="previous"></button>
+        <button type="button" id="play" class="icon-button play-button" aria-label="Reproduir" title="Reproduir" data-icon="play"></button>
+        <button type="button" id="next" class="icon-button" aria-label="Cançó següent" title="Cançó següent" data-icon="next"></button>
+      </div>
+      <div class="timeline">
+        <span id="elapsed" aria-hidden="true">0:00</span>
+        <input id="progress" type="range" min="0" max="1" value="0" step="any" aria-label="Posició de la cançó" disabled>
+        <span id="duration" aria-hidden="true">0:00</span>
+      </div>
+      <div class="player-tools">
+        <div class="volume">
+          <button id="volume-icon" type="button" class="icon-button" aria-label="Silenciar" title="Silenciar"></button>
+          <input id="volume" type="range" min="0" max="1" value="0.28" step="0.01" aria-label="Volum">
+        </div>
+        <button type="button" id="playlist-toggle" class="icon-button" aria-label="Llista de cançons" title="Llista de cançons" aria-expanded="false" aria-controls="playlist" data-icon="list"></button>
+      </div>
+      <p id="player-message" class="player-message" role="status" hidden></p>
+      <section id="playlist" class="playlist" aria-labelledby="playlist-title" hidden>
+        <div class="playlist-heading"><h2 id="playlist-title">Les nostres cançons</h2><span id="track-count"></span></div>
+        <ol id="track-list"></ol>
+      </section>
+    </div>
+    <audio id="audio" preload="none"></audio>
+  </section>
+
+  <dialog id="surprise" class="surprise" aria-labelledby="surprise-title">
+    <div class="surprise-inner">
+      <form method="dialog" class="close-form">
+        <button class="icon-button" aria-label="Tancar la sorpresa" title="Tancar la sorpresa" data-icon="close" autofocus></button>
+      </form>
+      <figure id="surprise-photo" class="memory-photo" hidden><img id="photo" alt=""></figure>
+      <article class="memory-letter">
+        <header class="memory-heading">
+          <p id="surprise-date" class="eyebrow"></p>
+          <span id="surprise-icon" class="memory-icon" aria-hidden="true"></span>
+          <h2 id="surprise-title" tabindex="-1"></h2>
+        </header>
+        <p id="photo-error" class="error" hidden>La foto no s’ha pogut carregar.</p>
+        <div id="surprise-text" class="surprise-text"></div>
+        <form id="early-form" hidden>
+          <label for="early-answer">Quina raça és?</label>
+          <input id="early-answer" name="answer" type="text" autocomplete="off" maxlength="60" aria-describedby="early-error" required>
+          <p id="early-error" class="error" role="alert"></p>
+          <button type="submit" class="primary">Provar la resposta</button>
+        </form>
+        <section id="movie-gifts" class="movie-gifts" aria-label="Suggeriments de pel·lis" hidden>
+          <div class="movie-grid">
+            <details class="movie-gift">
+              <summary class="cursor-interaction">
+                <span class="movie-ribbon" aria-hidden="true"></span>
+                <span class="movie-gift-label">Regal 1</span>
+              </summary>
+              <a class="movie-card cursor-interaction" href="https://www.netflix.com/watch/82090597" target="_blank" rel="noopener noreferrer">
+                <img src="./img/pelis/una-navidad-perfecta.jpg" alt="" width="216" height="320" loading="lazy">
+                <span class="movie-title">La razón de estar contigo: Una Navidad perfecta</span>
+                <span class="movie-description">Un gosset intenta reunir la seva família la nit de Nadal. És una pel·li tendra i familiar.</span>
+                <span class="movie-platform">Vere a Netflix <span aria-hidden="true">↗</span></span>
+              </a>
+            </details>
+            <details class="movie-gift">
+              <summary class="cursor-interaction">
+                <span class="movie-ribbon" aria-hidden="true"></span>
+                <span class="movie-gift-label">Regal 2</span>
+              </summary>
+              <a class="movie-card cursor-interaction" href="https://www.netflix.com/watch/80988988" target="_blank" rel="noopener noreferrer">
+                <img src="./img/pelis/croniques-de-nadal-2.jpg" alt="" width="216" height="320" loading="lazy">
+                <span class="movie-title">Crónicas de Navidad 2</span>
+                <span class="movie-description">Kate arriba al Pol Nord i ajuda el Pare Noel i els elfos a salvar el Nadal d’un antic elfo que el vol arruïnar.</span>
+                <span class="movie-platform">Vere a Netflix <span aria-hidden="true">↗</span></span>
+              </a>
+            </details>
+            <details class="movie-gift">
+              <summary class="cursor-interaction">
+                <span class="movie-ribbon" aria-hidden="true"></span>
+                <span class="movie-gift-label">Regal 3</span>
+              </summary>
+              <a class="movie-card cursor-interaction" href="https://www.primevideo.com/-/es/region/eu/detail/0RNA7FGRLKHSV1BNM01TY8Q33T" target="_blank" rel="noopener noreferrer">
+                <img src="./img/pelis/red-one.jpg" alt="" width="216" height="320" loading="lazy">
+                <span class="movie-title">Red One</span>
+                <span class="movie-description">Segresten al Pare Noel i el cap de seguretat del Pol Nord (Dwayne Johnson) s’ajunta amb un caçarecompenses (Chris Evans) per trobar-lo. Té acció i humor.</span>
+                <span class="movie-platform">Vere a Prime Video <span aria-hidden="true">↗</span></span>
+              </a>
+            </details>
+          </div>
+        </section>
+        <p id="surprise-signature" class="memory-signature">Aarón <span aria-hidden="true">♥</span></p>
+        <nav class="memory-nav" aria-label="Dies oberts">
+          <button type="button" id="day-previous"><span aria-hidden="true">←</span> Anterior</button>
+          <button type="button" id="day-next">Següent <span aria-hidden="true">→</span></button>
+        </nav>
+      </article>
+    </div>
+    <canvas id="effects" aria-hidden="true"></canvas>
+  </dialog>
+  <noscript><p class="noscript">Activa lo JavaScript per poder obrir lo calendari.</p></noscript>
+</body>
+</html>
