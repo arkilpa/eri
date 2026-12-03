@@ -30,7 +30,7 @@ body::before {
   z-index: -1;
   background:
     linear-gradient(90deg, #09191dcc 4%, #09191d48 68%, #09191d12),
-    var(--calendar-background, url("./fotos/nadal-fons.jpg")) right center / cover no-repeat,
+    var(--calendar-background, url("./fotos/nadal-fons.png")) right center / cover no-repeat,
     #0c2024;
 }
 body:has(dialog[open]) { overflow: hidden; }
