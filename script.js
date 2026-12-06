@@ -53,8 +53,9 @@ const days = [
     photo: "WhatsApp Image 2026-11-30 at 20.23.42.jpeg",
     alt: "Natros abraçats dins del reflex d’un mirall redó.",
     text: [
-      "En este mirall redó hi cabem justets. M’agrada mirar com tens lo cap al meu muscle i com mos agafem les mans. Amb tota la paret que hi ha a la foto, sempre acabo mirant just el trosset on estem els dos.",
-      "La pròxima vegada que féssem una foto així, recorda’m que primer et faci una abraçada ben forta. Després ja traurem el mòbil. A mi la part que més m’agrada és aquella en què tens el cap arrimat i jo puc quedar-me allí amb tu un ratet més."
+      text: [
+      "Esta foto també va ser de les primeres que mos vam fer. Anàvem los dos matching i estàvem súper guapos. Cada vegada que penso en tu, penso: «Vaya sort he tingut de trobar una persona tan guapa, especial i única com tu».",
+      "Espero estar sempre en tu i que mos puguem fer fotos com estes tota la vida. I ens hem de comprar més coses per anar matching, jeje. Te amo, amor."
     ]
   },
   {
