@@ -66,13 +66,13 @@ const days = [
       "Quan no tinc ganes de fer res ni d’estar en ningú, allí estàs tu, sempre al meu costat. T’ho estaré agraït tota la vida. T’estimo moltíssim, amor meu."
     ]
   },
-  {
-    title: "Quan mos agafa lo riure",
+   {
+    title: "La primera foto junts",
     photo: "WhatsApp Image 2026-11-30 at 20.23.43.jpeg",
     alt: "Natros dos tapant-mos la boca i fent cara de contindre lo riure.",
     text: [
-      "En esta estem tapant-mos la boca com si algú s’hagués de creure que no estàvem rient. Tu encara fas una cara prou normal i jo ja quasi ni puc obrir els ulls. Només de mirar-me la cara em torna a agafar lo riure.",
-      "M’encanta quan em passa això amb tu. Sobretot aquella segona vegada, quan ja sembla que mos hem calmat, te torno a mirar i tornem a començar. No sé què tindrem natros dos, però val la pena que algú faci una foto quan mos torna a passar."
+      "Esta foto m’agrada molt perquè diria que va ser la primera que mos vam fer. Encara me’n recordo que va ser a classe de Marisa. Estàvem mirant coses del llibre i, si no m’equivoco, jo estava allí davant passant les diapositives d’un PDF. Tu vas vindre a fer una foto a la pantalla o algo així, i al final mos vam fer esta foto junts.",
+      "I ja que hi som, et vull tornar a donar les gràcies per tots los dies que vam passar junts, tant a primer de mitjà com a segon. M’ho vaig passar molt bé a classe en tu, amor meu. Vam treballar moltíssim i, entre una cosa i l’altra, també vam riure un munt. M’alegro molt d’haver coincidit en tu en esta vida, amor. T’estimo moltíssim."
     ]
   },
   {
