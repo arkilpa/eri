@@ -77,9 +77,9 @@ const days = [
   },
   {
     title: "Quan m’apareix el teu nom",
-    text: [
-      "Quan em surt «Erika» al mòbil i estic fent qualsevol cosa, me’n vaig directe a vore què m’has enviat. A vegades tinc més ganes de sentir un àudio teu explicant qualsevol tonteria que de continuar el que estava fent.",
-      "M’encanta que em contis les coses menudes del dia, les que potser no contaries a ningú més perquè són una tonteria. A mi ja me fan content. I si de cop em surt enviar-te un cor quan no estàvem parlant, és que t’he trobat a faltar i m’ha sortit així."
+       text: [
+      "Realment no sabia ben bé com dir-t’ho, amor. Al principi, quan mos vam començar a parlar, estava súper pendent del mòbil. Cada vegada que em sortia una notificació, mirava si eres tu per contestar-te ràpid. No sé, en part ja m’agradaves una mica, o dit d’una altra manera, m’interessaves. I com més parlàvem, més ganes tenia de seguir parlant en tu, de jugar, de quedar i d’anar a classe junts a riure i a fer faena.",
+      "També vaig estar molt content el primer dia que vam quedar per anar al Bonicci. Ara ja no hi vols ni anar :( Que sàpigues que m’ho vaig passar molt bé i me’n recordaré sempre, bebesita. Vull seguir menjant en tu sempre, provar tots los menjars i, ja que hi som, viatjar a tots los llocs del món en tu. T’estimo moltíssim, bebè. Espero poder ser sempre gordito en tu."
     ]
   },
   {
