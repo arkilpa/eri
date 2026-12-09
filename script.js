@@ -83,12 +83,12 @@ const days = [
     ]
   },
   {
-    title: "El meu braç ja sap on anar",
+    title: "Lo dia de la nostra graduació",
     photo: "WhatsApp Image 2026-11-30 at 20.34.37.jpeg",
-    alt: "Natros asseguts entre la gent, amb lo meu braç al voltant teu.",
-    text: [
-      "M’agrada molt esta foto, amb tota la gent al voltant i natros sentadets junts. Fa gràcia com em surt posar-te lo braç per damunt quasi sense pensar-ho. Si et tinc al costat, és més fort que jo.",
-      "Tinc ganes de seguir sortint a fotos així amb tu i que, després, quan mos les miréssim, em diguis què estava passant just abans. Segur que tu te’n recordes més que jo. De com estaves de guapa sí que me’n recordaré."
+    alt: "Natros a la graduació.",
+       text: [
+      "I com oblidar lo dia de la graduació, que anaves preciosa en lo vestidet marró, i jo en la teua camisa JASDHASJKDH. Me’n recordaré sempre de la nostra graduació junts.",
+      "Després vam anar a sopar al parc, on feien allò de les hamburgueses, i vam acabar dormint juntets. M’ho vaig passar súper bé aquell dia. T’estimo molt, amor meu."
     ]
   },
   {
