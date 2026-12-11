@@ -92,10 +92,10 @@ const days = [
     ]
   },
   {
-    title: "Si tens un dia de merda",
+    title: "Quan tinguis un mal dia",
     text: [
-      "Si avui has tingut un dia de merda, vine. Si tens ganes de desfogar-te, conta-m’ho tot, encara que comencis per una cosa i acabis parlant-me de deu. I si estàs farta del tema i et ve de gust fer qualsevol altra cosa, també m’hi apunto.",
-      "I si només necessites que t’abraci, ja està, amor. Et faig una abraçada de les llargues i mos quedem tranquilets. M’agrada poder estar amb tu també estos dies."
+      "Ja saps que sempre que hagis tingut un dia de merda, vine. Si tens ganes de desfogar-te, conta-m’ho tot, encara que comencis per una cosa i acabis parlant-me de una altra completament diferent o acabem rient. I si no vols parlar del tema simplement et ve de gust fer qualsevol altra cosa, també estic per tu",
+      "Com si només necessites que t’abraci, ja està, amor. Et faig una abraçada de les llargues i mos quedem els dos junts trankilets igual que fas tu sempre que sapigues que hem tens per a tot i t'escoltare aunque sigui la mateixa cosa 1000 veguades. M’agrada poder estar amb tu també estos dies igual que tu estas per mi, t'estimo eri <3."
     ]
   },
   {
