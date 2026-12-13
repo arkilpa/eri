@@ -117,10 +117,10 @@ const days = [
     ]
   },
   {
-    title: "Fem una volteta?",
+    title: "Anem a fem una volteta?",
     text: [
-      "Un dia d’estos vull que anéssim a vore les llums i a fer una volteta sense pressa. Comprem algo calent pel camí i m’expliques lo que vulguis. Ja mos pensarem on anar mentre caminem.",
-      "Si fa molt de fred, em dones la mà i la posem dins la butxaca de la jaqueta. I quan et digui «va, una foto», fes-me una mica de cas, que després m’agrada vore-les quan estic a casa."
+     "Això, més que dir-te algo, és una proposta per a estos Nadals, amor. Un dia d’estos podríem anar a Barcelona, Reus o Tarragona a passar lo dia tots dos junts. Podríem anar de compres i menjar algo súper bo per dinar.",
+    "I després, quan se faci fosc, anar a vore les llums de Nadal i pegar una volteta tots dos juntets."
     ]
   },
   {
