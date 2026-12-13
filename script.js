@@ -101,19 +101,19 @@ const days = [
   {
     title: "Per més migdiades juntets",
     photo: "WhatsApp Image 2026-11-30 at 20.34.38 (1).jpeg",
-    alt: "Natros estirats amb los ulls tancats, entre un coixí verd i peluixos.",
+    alt: "Natros fen-mos los morts.",
     text: [
-      "Esta foto amb lo coixí verd i tots los peluixos em fa molta gràcia. Tu tens los ulls tancats, súper tranquil·la, i jo, no sé per què, vaig pensar que traure la llengua era bona idea. Encara així és una de les que més m’agrada de vore.",
-      "M’encanta quan t’adorms així al meu costat. Si se m’adorm lo braç, jo aguanto un ratet més, que em sap mal moure’m i despertar-te. I si em quedo adormit jo també, encara millor, amor."
+     "Esta foto a casa teua fent los morts em fa molta gràcia. M’agrada moltíssim perquè em recorda les migdiades que fem los dos.",
+     "Mira que mai m’ha agradat fer-ne, però des que estic en tu, em gito al llit, t’abraço i simplement se’m tanquen los ulls. El simple fet d’estar en tu em transmet felicitat."
     ]
   },
   {
-    title: "Quan tornem a fer sushi?",
+    title: "Quan anem al sushi?",
     photo: "Collage de sushi entre amigos.webp",
     alt: "Collage de quatre fotos de natros al restaurant i dels plats de sushi.",
     text: [
-      "Mira que hi havia sushi damunt la taula i jo fent lo tonto amb una peça davant de l’ull. Tu amb lo mòbil i els plats al davant, i encara vam tindre temps de fer fotos a tot. Només de vore el collage ja em torna a entrar gana.",
-      "Tinc ganes de tornar a anar a menjar sushi amb tu, amor. Demanem uns quants plats i fem allò de «prova este, que està boníssim» fins que ja no podem més. Si l’última peça és la teva preferida, te la deixo. Si també és la meva, demanem més i ja està."
+     "Ja saps que m'encanta menjar, però menjar en tu és una altra cosa. És com si ho disfrutés tot el doble, sobretot quan anem al sushi los dos i mos posem gorditos.",
+     "M'agrada moltíssim. Hi hem de tornar estos Nadals, amor. I te faré una foto com la que me vas fer tu amb el sushi a la mà. M'encanta com queda! Així podrem tenir una foto xuli de cadascú."
     ]
   },
   {
