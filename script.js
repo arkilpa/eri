@@ -124,12 +124,12 @@ const days = [
     ]
   },
   {
-    title: "Jo m’assec al teu costat",
+    title: "Viatjes en bus",
     photo: "WhatsApp Image 2026-11-30 at 20.34.38.jpeg",
-    alt: "Natros asseguts a l’autobús fent lo mateix posat amb la mà a la cara.",
+    alt: "Natros asseguts a l’autobús.",
     text: [
-      "A la foto del bus fem la mateixa cara amb la mà al mateix lloc. No sé quin dels dos va copiar a l’altre, però mos ho vam prendre molt en sèrio. Em fa gràcia que entre totes les fotos també mos quedés esta.",
-      "Vull més viatges amb tu, amor. D’estos que t’asseus al meu costat i abans que arranque el bus ja estem fent tonteries. I si de tornada t’entra son, t’arrimes i et quedes com vulguis. Jo ja sé estar quiet quan és per tu."
+     "En esta foto sortim los dos al bus. Va ser una de les primeres vegades que vam anar a algun lloc amb bus, los dos juntets, i me’n recordo de com m’encantava anar en tu.",
+      "I encara m’encanta gitar-mos los dos juntets i fer una mini migdiadeta o simplement agafar-mos de la mà. Sempre m’ha encantat, amor meu. T’estimo moltíssim i tinc moltes ganes d’anar en tu a qualsevol lloc."
     ]
   },
   {
