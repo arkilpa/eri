@@ -133,26 +133,27 @@ const days = [
     ]
   },
   {
-    title: "Una cançó per als dos",
+     {
+    title: "La música que m’has ensenyat",
     text: [
-      "Si estigués amb tu ara et passaria un auricular i et diria «escolta esta». Segur que encara no hauríem arribat al tros que et volia ensenyar i jo ja l’estaria cantant fluixet o t’hauria tornat a tocar lo braç per dir-te «ara, ara».",
-      "Un dia hem de fer una llista dels dos. Cadascú hi posa les que li agraden, i si jo poso la mateixa massa vegades, em pots prendre el mòbil. Després et toca a tu posar-ne una i a mi fer veure que no me la sé."
+      "Una de les coses que m’has fet descobrir és tot lo món de la música. Jo ja n’escoltava un poquet, però amb tu he vist que et pots endinsar molt més en les cançons i que poden tindre molt més significat del que em pensava. Encara que en algunes coses tenim gustos diferents, gràcies a tu ara escolto molta més música i la disfruto molt més.",
+      "Me’n recordo que una de les primeres cançons que em vas dedicar, si no va ser la primera, va ser «Dos adolescentes y su primer amor». I és que literalment som naltros. Vull seguir escoltant música en tu i deixant-te un auricular al bus, encara que a vegades no el vulguis, jeje. T’estimo moltíssim, gordita."
     ]
   },
   {
-    title: "Com me mires aquí",
+    title: "Lo nostre primer Halloween junts",
     photo: "WhatsApp Image 2026-11-30 at 20.34.39 (1).jpeg",
     alt: "Tu i jo vestits de fosc sota una làmpada de cristall, amb tu mirant-me de costat.",
     text: [
-      "Jo amb los braços creuats fent-me el serio, la làmpada brillant per tot arreu i tu mirant-me de costat. No sé què devia fer jo per a que em miressis així, però m’encanta esta foto. I que guapa estàs, amor, de veritat.",
-      "Quan mos arreglem i et veig preparada, sempre tinc ganes de dir-t’ho un altre cop. Si algun dia et dic «espera, que vull una foto», segurament és perquè t’acabo de vore i penso que me’n vull recordar."
+      "Encara me’n recordo de com de bé m’ho vaig passar aquell dia. Ja sé que fa poquet, però ja tinc ganes de repetir-ho. La pizza que vam fer i tot lo menjar estava boníssim. Vam menjar un munt i mos vam posar ben gorditos, jeje.",
+      "Després mos vam vestir i vam intentar fer algunes fotos. No mos van acabar de sortir del tot bé, però a mi m’encanten igualment. I anaves guapíssima en este vestit marró i amb lo maquillatge perfecte. Ets la millor, guapíssima. T’estimo moltíssim, amor meu."
     ]
   },
   {
     title: "Ja tinc ganes de tornar-te a vore",
     text: [
-      "A vegades mos acabem de despedir i quan arribo a casa ja tinc ganes de vore’t un altre cop. Em passa sobretot quan havia pensat en fer-te un altre bes i ja havíem tancat la porta.",
-      "Què hi farem, amor. Si et dic que et trobo a faltar encara que mos haguem vist fa res, és veritat. Quan mos tornéssim a vore, vine directa a abraçar-me. Ja m’encarrego jo del bes que faltava."
+      "A vegades mos acabem de despedir i, quan encara estic de camí cap a casa, ja estic pensant en lo besito que t’acabo de fer. Hi ha dies que encara no he tancat ni la porta de casa i ja et trobo a faltar. Ja tinc ganes de tornar-te a abraçar i de parlar en tu.",
+      "I mira que parlem quasi cada dia, però igualment tinc ganes de tindre’t al costat, d’abraçar-te i de consolar-te quan ho necessites. Ets la millor persona del món i lo millor que m’ha passat a la vida. T’estimo moltíssim, amor meu."
     ]
   },
   {
@@ -160,15 +161,17 @@ const days = [
     photo: "WhatsApp Image 2026-11-30 at 20.34.39 (2).jpeg",
     alt: "Selfie al mirall, amb una cortina de fons i jo abraçant-te per darrere.",
     text: [
-      "En esta foto del mirall tu fas cara normal i jo, per variar, estic fent lo tonto darrere teu. Però si mires les mans, em tens ben enganxat a la teva cintura. Lo de la ganyota ja ho sé fer sol. Lo d’abraçar-te així només ho vull fer amb tu.",
-      "Si algun dia em dius «va, que només és una foto», deixa’m apretar-te un poquet més abans de marxar. La foto dura un segon i jo amb l’abraçada sempre en voldria algun més."
+      "Esta foto ens la van fer un dia que vam anar a Tarragona amb ton pare. Me’n recordo que aquell dia estava superindecís amb la sudadera blanca que es veu al fons. Tu em vas animar a comprar-me-la i al final te vaig fer cas. Ara m’agrada moltíssim.",
+      "També vull aprofitar per donar-vos les gràcies a tu, a ton pare, a ta mare i a tota la teua família per tot lo que heu fet per mi. Gràcies per tots los dinars a què m’heu convidat, per tots los llocs on hem anat i per tots los ratets que hem passat junts. Tot això m’ha fet molta il·lusió i espero poder seguir disfrutant de molts més dies així amb vatros.",
+      "Moltes gràcies, amor meu. T’estimo moltíssim."
     ]
   },
   {
     title: "Coses teues que em fan tontet",
     text: [
-      "M’encanta la cara que fas quan aguantes lo riure i saps perfectament que t’he pillat. També quan estàs concentradíssima amb algo i t’he de dir «amor» dos vegades perquè em miris. Quan finalment em mires, a vegades ni recordo què et volia dir.",
-      "I quan et surt lo somriure només de vore’m, ja m’has guanyat. Si em preguntes «què mires?» segurament serà això. Deixa’m mirar-te un poquet més i després ja et contesto."
+      "Una altra cosa que m’agrada molt fer en tu és mirar sèries i pel·lis. Ets una gordita i molts dies t’acabes adormint a mitja pel·li, però igualment m’encanta mirar-les amb tu.",
+      "Me’n recordo que la primera sèrie que vam vore junts va ser Arcane. Feia temps que la volia vore i mai m’animava. Quan em vas dir que l’havies començat i que volies seguir mirant-la amb mi, em vaig ficar molt content, amor meu.",
+      "Ets la millor girlfriend del món i t’estimo infinitament infinit. Vull seguir mirant pel·lis i sèries en tu i anar molt més al cine junts. Encara que hi anéssim amb més gent, a mi lo que més m’agrada és seure al teu costat. Te amo, bebecita."
     ]
   },
   {
@@ -176,8 +179,8 @@ const days = [
     photo: "Collage de Nintendo, One Piece y Barça.webp",
     alt: "Collage amb la zona de Nintendo, una escena de One Piece, natros a l’autobús i un autobús del Barça.",
     text: [
-      "M’encanta tot lo que hi hem acabat posant aquí. Nintendo, los de One Piece, el bus del Barça i natros fent aquella cara al bus de veritat. Quan miro el collage em vénen ganes de tornar a fer una sortideta així amb tu i aturar-mos cada dos minuts a mirar algo.",
-      "Tinc moltes ganes de fer més plans d’estos, de tornar amb los peus cansats i tantes fotos que no sapiguéssim quina triar. I si em dius «mira allò!» quan ja estàvem anant cap a l’altra banda, ja hi tornem. Jo em quedo tan content si puc anar-hi amb tu."
+      "Mai havia anat a un Saló del Manga i gràcies a tu, que em vas voler acompanyar, hi vaig acabar anant. M’ho vaig passar súper bé, amor meu. Encara m’encanta la figura de Luffy que em vaig comprar aquell dia. Tinc moltes ganes de tornar-hi en tu.",
+      "També me’n recordo de la volta que vam fer per Barcelona. Vam anar al centre comercial, vam comprar unes cosetes i encara vam tindre temps de passar pel camp del Barça. I tot això en un matí! Va ser un matí de no parar i m’ho vaig passar molt bé. Gràcies per vindre en mi, amor meu. Vull repetir dies així i anar a molts més llocs amb tu."
     ]
   },
   {
@@ -185,15 +188,15 @@ const days = [
     photo: "WhatsApp Image 2026-11-30 at 20.34.39 (3).jpeg",
     alt: "Jo et faig un bes al front mentre tu fas una foto al mirall.",
     text: [
-      "Per al dia 22 et volia guardar esta foto. Tu fent-la al mirall i jo fent-te un beset al front. Em fa gràcia que hi hagi un altre 22 al calendari per dir-te que et vull igual o més que aquell 22 d’abril.",
-      "Si estiguessis aquí te’n faria un altre ara mateix, i segur que després en vindria algun més. Si estàs llegint això sola, quan em vegis vine a cobrar-los. T’estimo molt, amormeu."
+      "Esta foto mos la vam fer perquè tu em vas dir de fer-la. A tu t’agrada bastant i jo encara no sé si és la cara que faig o com em queda lo coll, però cada vegada que la miro em quedo pensant lo guapíssima que surts tu. Com a totes les fotos, vaja.",
+      "Quan et maquilles estàs súper guapa i sense maquillar també estàs divina. I per molt que diguis que no, tens molt de maneig fent fotos. Sempre trobes l’angle, amor. T’estimo moltíssim."
     ]
   },
   {
     title: "El regal que et faria ara",
     text: [
-      "Si et pogués regalar lo que em donés la gana, et regalaria un dia sencer per natros dos. Dormim fins tard, mirem algo tapadets, sortim si mos ve de gust. I quan arribe l’hora de despedir-mos, encara tenim temps per quedar-mos una mica més.",
-      "Jo amb un dia així ja soc molt feliç, amor. Em fa molta gràcia que, encara que ens hàgim passat tota la tarda junts, al final sempre em surt lo «va, queda’t cinc minutets més»."
+      "Aquí aprofito per dir-te que tinc un munt de regals pensats per a tu, amor. A vegades veig alguna cosa i penso «això li encantaria a l’Erika», i ja em venen ganes de comprar-t’ho només per vore la cara que fas quan ho obres. I de plans també en tinc un munt. Vull anar a molts més llocs amb tu, provar menjars nous i fer totes aquelles coses que sempre diem «algun dia ho farem».",
+      "També em fa molta il·lusió pensar en tots los plans que podrem fer quan siguéssim més grans. I mentrestant, jo ja soc feliç quedant per sopar algo bo o mirant una pel·li juntets, encara que t’acabis adormint, jeje. Que sàpigues que ets la millor nòvia del món i que tinc moltes ganes de fer totes estes coses en tu. T’estimo moltíssim, amor meu."
     ]
   },
   {
@@ -201,15 +204,16 @@ const days = [
     photo: "WhatsApp Image 2026-11-30 at 20.34.39 (4).jpeg",
     alt: "Natros drets davant d’un mirall amb marc de fusta, ben a prop l’un de l’altra.",
     text: [
-      "En esta foto jo aguanto lo mòbil i tu estàs davant meu amb lo jersei negre i aquella llum roja darrere. Me’n recordo que em feia molta il·lusió tindre una foto així amb tu. Encara em fa somriure cada vegada que la veig.",
-      "Esta nit, quan tinguis un ratet entre tot lo de Nadal, pensa que tinc moltes ganes d’abraçar-te així de prop. Si mos veiem, t’agafo ben fort i et dic bon Nadal a l’orella. I després et faig un bes, que també toca."
+      "Esta foto mos la vam fer lo mateix dia que la del 22, però esta m’agrada molt més. M’encanta com quedem los dos. Bé, sobretot com quedes tu, que sempre surts guapíssima. I lo teu espill és molt bonic per fer-mos fotos, també t’ho dic, jeje.",
+      "M’encanta que moltes vegades sigues tu qui em diga «va, fem-mos una foto». A mi a vegades em costa un poquet demanar-ho perquè em fa vergonya, però m’encanta fer-me fotos en tu. I penjar-les també, depèn de quina, jajaja. Després les torno a mirar i penso que sort que em vas dir de fer-la, amor meu."
     ]
   },
   {
     title: "Bon Nadal, Erika",
     text: [
-      "Bon Nadal, amor meu. Espero que avui disfrutes molt, mengis lo que més t’agradi i riguis un munt. I si et veig, prepara’t, perquè et penso fer una abraçada d’aquelles que duren fins que un dels dos se’n cansa. Ja t’aviso que jo tardo.",
-      "Em fa moltíssima il·lusió passar un altre Nadal amb tu. Gràcies per fer-m’hi lloc i per tots los moments junts que encara estem fent, fins i tot en dies que van plens de coses. T’estimo moltíssim, guapa."
+      "Bon Nadal, amor meu. Espero que avui disfrutes molt i que ho passes amb tota la il·lusió que et fa Nadal. A mi em fa moltíssima il·lusió passar estos Nadals en tu, i també pensar en tots los que vindran.",
+      "Algun dia, quan siguéssim més grans, vull decorar la nostra caseta en tu. Posar l’arbre i les llumetes, fer cagar lo tió i, més avant, quan tinguéssim bebès, deixar-los los regals baix de l’arbre i vore quina cara fan quan es desperten i els troben. Només de pensar-hi ja em fa moltíssima il·lusió, amor.",
+      "Que sàpigues que ets la millor nòvia del món. T’estimo moltíssim i tinc moltes ganes de passar tots estos Nadals al teu costat."
     ]
   },
   {
@@ -217,15 +221,15 @@ const days = [
     photo: "WhatsApp Image 2026-11-30 at 20.34.39 (5).jpeg",
     alt: "Natros sota lo cartell dels 18 anys, amb globus i una decoració rosa de festa.",
     text: [
-      "M’agrada un munt mirar esta foto i vore’t amb la banda, los globus i el 18 darrere. Em feia il·lusió fer-mos una foto juntets en un dia tan teu, i ara em fa molta il·lusió tindre-la cada vegada que torno a mirar aquell dia.",
-      "Espero de veritat que disfrutes molt els 18, amor. I jo espero estar al teu costat als 19 i als que vinguin després, molestant-te un poc perquè mos féssim una foto abans que s’acabi la festa. Després te l’ensenyo i em fas repetir-la perquè he sortit fent una cara rara."
+      "Esta foto és del teu cumple. Fa no res, però no saps lo que em va costar guardar-te la sorpresa. Cada vegada que et preparo un regal o alguna coseta, em fa tanta il·lusió que tinc ganes de contar-t’ho de seguida. Ja ho saps, sempre t’ho acabo contant tot i això de guardar-te secrets em costa un munt, jeje.",
+      "Espero que t’ho passessis súper bé aquell dia i que la sorpreseta t’agafés desprevinguda. I estaves guapíssima amb lo makeup que al final et vas fer, encara que al principi no volies. M’encanta tindre esta foto dels dos del dia que vas fer 18 anys. T’estimo molt, amor meu."
     ]
   },
   {
     title: "Quedem a casa?",
     text: [
-      "Avui voto per quedar-mos a casa. Triem una pel·li, agafem lo que tinguéssim de menjar i mos tapem. Si tardem mitja hora en triar perquè anem parlant, tampoc passa res. Per mi ja compta com a bon pla des de que arribes.",
-      "I si a mitja pel·li et quedes adormida damunt meu, jo baixo el volum i ja la continuarem demà. Tinc la millor part aquí igualment, que ets tu, tota tapadeta i abraçadeta amb mi."
+      "Encara me’n recordo de tots estos dimecres que sortíem més pronte de classe i et quedaves amb mi fins que era l’hora d’anar amb ma mare. A vegades pegàvem una volteta pel parc i altres dies fèiem qualsevol cosa per passar l’estona. Jo estava molt content que et quedessis i sempre t’ho agrairé, gordita meua.",
+      "Gràcies per tots estos dimecres i per tots los dies que vinc a casa teua o vens tu a casa meua. A vegades només mos gitem un rato i xerrem de qualsevol cosa, i quan toca marxar sempre penso que m’hi quedaria un poquet més. M’encanta estar los dos juntets així. T’estimo moltíssim."
     ]
   },
   {
@@ -233,15 +237,16 @@ const days = [
     photo: "WhatsApp Image 2026-11-30 at 20.34.39.jpeg",
     alt: "Natros vestits de negre amb la cara pintada, sota una làmpada de cristall.",
     text: [
-      "Aquí tu tens lo nas pintat i els colors al front, i jo aquelles ratlles a la galta i una cara de dur que no enganyo a ningú. Només de pensar en qui dels dos devia començar a riure primer ja em fa gràcia.",
-      "Vull fer més fotos així amb tu, amor. Fem un altre pla d’estos que mos acabem pintant la cara, i a la foto provem d’aguantar una mica més. Si em mires de reüll abans que dispari el mòbil, segurament perdo jo una altra vegada."
+      "Esta foto també mos la vam fer lo dia de Halloween. Potser m’agrada una mica més que l’altra, tot i que faig una cara de tonto que em fa riure cada vegada que la miro. Em va encantar lo maquillatge que em vas fer, i tu anaves guapíssima. Ja sé que t’ho vaig dir al dia 17, però és que miro esta foto i em tornen a vindre ganes de dir-t’ho.",
+      "I al final encara no sé si vam arribar a mirar cap pel·li. Jo diria que no, perquè sempre diem «ara la posem» i mos quedem xerrant o fent qualsevol altra cosa fins que ja ni mos en recordem. I a mi això també m’agrada molt, perquè després me’n recordo de com de bé m’ho vaig passar aquella nit en tu i de la pel·li ni sé quina volíem mirar. T’estimo, amor meu."
     ]
   },
   {
     title: "Gràcies per tots los ratets junts",
     text: [
-      "Gràcies pels ratets que mos quedem parlant encara que ja faci estona que ens hem de despedir. Pels «vine, seu aquí» i pels dies que estava fent lo meu i em vas escriure i ja em vas alegrar la tarda.",
-      "A vegades quan passa tot això ni et dic lo content que em fa. Ara t’ho dic tranquil·lament. M’ho passo súper bé amb tu en estes coses menudes, i em fa molta il·lusió pensar en totes les que encara mos queden."
+      "Ja s’acaba este calendari i estic molt content d’haver-te’l fet, amor meu. M’ha costat bastant preparar-lo. Hi ha dies que he canviat lo text més d’una vegada perquè no acabava de trobar com dir-te lo que volia. Però vore la il·lusió que et feia obrir cada dia m’ha fet pensar que ha valgut molt la pena.",
+      "M’encanta vore la il·lusió que et fan les coses que et preparo. Per a mi això ja és un regal, i també és per això que sempre tinc ganes de fer-te’n més. Espero que t’hagi agradat molt anar obrint lo calendari i recordar amb mi totes estes coses que hem viscut junts.",
+      "I encara queden dos dies, jeje. Demà tens una sorpreseta i l’últim dia te n’he guardat una altra que crec que t’agradarà molt. T’estimo moltíssim, amor meu."
     ]
   },
   {
