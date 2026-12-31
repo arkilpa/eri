@@ -575,6 +575,12 @@ function openDay(day, button) {
   const showRiddle = day === EARLY_DAY && canOpenEarly;
   const entry = days[day - 1];
   lastDayButton = button;
+  if (day === 31 && !locked) {
+    if (dialog.open) dialog.close();
+    setPlaylistOpen(false);
+    window.openCarta31(entry);
+    return;
+  }
   currentDay = day;
   earlyForm.hidden = !showRiddle;
   earlyAnswer.value = "";
