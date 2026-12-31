@@ -55,9 +55,7 @@ window.openCarta31 = (() => {
       <p class="c31-hint">Toca lo segell, amor</p>
       <article class="c31-letter" hidden><h2></h2><div></div><p class="s">Aarón ♥</p>
         <button class="c31-btn">Les teues flors</button></article>
-      <div class="c31-flowers" hidden>
-        <video class="loop" src="./fotos/dia-31-loop.mp4" muted loop playsinline preload="auto"></video>
-        <video class="intro" src="./fotos/dia-31-intro.mp4" muted playsinline preload="auto" aria-label="Ram de flors de cirerer obrint-se davant la lluna"></video></div>`;
+      <div class="c31-flowers" hidden></div>`;
     for (let i = 0; i < 18; i++) {
       const p = document.createElement("i");
       p.className = "p";
@@ -81,20 +79,11 @@ window.openCarta31 = (() => {
         q(".c31-letter").hidden = false;
       }, 2500);
     };
+    Flors.prepara().catch(console.error);   // el Python ja va treballant mentre llig la carta
     q(".c31-btn").onclick = () => {
       q(".c31-letter").hidden = true;
       q(".c31-flowers").hidden = false;
-      const intro = q(".intro"), loop = q(".loop");
-      const still = () => {   // si el mòbil no deixa posar el vídeo
-        const img = new Image();
-        img.src = "./fotos/dia-31-flors.webp";
-        img.alt = "Ram de flors de cirerer davant la lluna";
-        q(".c31-flowers").replaceChildren(img);
-      };
-      loop.onplaying = () => { intro.style.visibility = "hidden"; };
-      intro.onended = () => loop.play().catch(still);
-      intro.onerror = still;
-      intro.play().catch(still);
+      Flors.mostra(q(".c31-flowers"));
     };
     box.classList.remove("opening");
     box.showModal();
