@@ -101,8 +101,7 @@ window.Flors = (() => {
         g.globalAlpha = limit(p.v); petal(i, p.x, p.y, .6, p.v * 4 + i);
       });
       g.globalAlpha = 1;
-      g.textAlign = "center"; g.font = "italic 20px Georgia"; g.fillStyle = "#ffd9e0"; g.fillText("Per a l’Erika", 206, 690);
-      g.font = "10px Georgia"; g.fillStyle = "#97808a"; g.fillText("flors: diamondart.dev", 206, 708);
+      g.textAlign = "center"; g.font = "italic 20px Georgia"; g.fillStyle = "#ffd9e0"; g.fillText("Per a Erika", 206, 690);
       requestAnimationFrame(pinta);
     }
     requestAnimationFrame(pinta);
